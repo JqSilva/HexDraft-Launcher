@@ -56,20 +56,3 @@ Si intentas actualizar la aplicación y obtienes un error de instalación porque
 * Si al actualizar los metadatos o matchups la sincronización falla con errores de bloqueo del navegador, asegúrate de que no haya instancias de Puppeteer colgadas de ejecuciones anteriores. Reiniciar HexDraft limpiará estas instancias de forma segura.
 
 ---
-
-## 💻 Notas para el Desarrollador (Cómo publicar una versión)
-
-Para ti (el administrador del proyecto), el flujo de actualización de este instalador es:
-
-1. **Compilar en el repositorio de desarrollo:**
-   Ejecuta el script de compilación automatizado en tu repositorio privado:
-   ```powershell
-   python launcher/compilar-hexdraft.py
-   ```
-   Esto generará el paquete compilado en `release/HexDraft/` y ejecutará la herramienta de Inno Setup para compilar el instalador final en `dist-installer/HexDraft_Setup.exe`.
-
-2. **Publicar en este repositorio:**
-   * Entra a la página de este repositorio público en GitHub.
-   * Haz clic en **Releases** -> **Draft a new release**.
-   * Escribe la versión correspondiente (ej. `v1.0.0`) y adjunta el archivo `HexDraft_Setup.exe` generado.
-   * ¡Publica el release para que todos los usuarios puedan descargarlo desde este repositorio!
