@@ -1,0 +1,11 @@
+# Ignorar archivos locales temporales
+*.log
+*.tmp
+*~
+
+# Ignorar archivos de sistema y carpetas específicas de editores
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
