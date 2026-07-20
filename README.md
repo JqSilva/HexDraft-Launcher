@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/JqSilva/HexDraft/master/public/app-icon.png" alt="HexDraft Logo" width="128" />
+  <img src="app-icon.png" alt="HexDraft Logo" width="128" />
 </p>
 
 <h1 align="center">HexDraft Launcher & Instalador</h1>
