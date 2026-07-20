@@ -1,58 +1,63 @@
-#  HexDraft Setup & Launcher
+<p align="center">
+  <img src="https://raw.githubusercontent.com/JqSilva/HexDraft/master/public/app-icon.png" alt="HexDraft Logo" width="128" />
+</p>
 
-¡Bienvenido al instalador oficial de **HexDraft**! Esta aplicación es un asistente y compañero táctico en tiempo real para League of Legends que se integra con la API del cliente de juego (LCU) y sincroniza builds y estadísticas de matchups de forma automatizada.
+<h1 align="center">HexDraft Launcher & Instalador</h1>
 
-Este repositorio público está dedicado exclusivamente a la distribución y mantenimiento del instalador y de las guías de inicio rápido.
+<p align="center">
+  <b>Distribución Oficial e Instalador para Windows de HexDraft</b>
+</p>
 
----
-
-##  Descarga e Instalación
-
-Para instalar HexDraft en tu sistema, sigue estos sencillos pasos:
-
-1. **Descarga la última versión:**
-   Dirígete a la sección de [Releases (Lanzamientos)](../../releases) en este repositorio y descarga el instalador ejecutable más reciente: `HexDraft_Setup.exe`.
-
-2. **Ejecuta el instalador:**
-   Haz doble clic sobre el archivo descargado. 
-   >  **Nota sobre Windows Defender / SmartScreen:** Dado que el instalador es nuevo y no cuenta con una firma digital de pago (código firmado), es probable que Windows SmartScreen muestre una advertencia. Puedes continuar haciendo clic en **"Más información"** y luego en **"Ejecutar de todas formas"**. El código de este instalador y la aplicación es 100% seguro.
-
-3. **Configuración de inicio:**
-   Durante la instalación, puedes activar la casilla para iniciar HexDraft automáticamente al encender tu PC, así como crear un acceso directo en tu escritorio.
+<p align="center">
+  Este repositorio está dedicado a la distribución pública, actualización y guías de instalación de HexDraft: el asistente táctico en tiempo real para League of Legends.
+</p>
 
 ---
 
-##  Requisitos del Sistema
+## Descarga e Instalación
 
-* **Sistema Operativo:** Windows 10 o Windows 11 (64-bit).
-* **Dependencias:** League of Legends instalado.
-* **Privilegios:** Ejecución normal (no requiere permisos de Administrador para su uso diario).
+Para instalar HexDraft en tu equipo:
 
----
+1. **Descargar Instalador**:
+   Accede a la sección de Releases de este repositorio y descarga la versión más reciente: `HexDraft-Setup-X.X.X.exe` (o la versión Administrador `HexDraft-Setup-Admin-X.X.X.exe`).
 
-##  ¿Cómo funciona HexDraft?
+2. **Ejecutar Instalador**:
+   Haz doble clic sobre el ejecutable descargado y sigue las instrucciones en pantalla.
 
-HexDraft opera en segundo plano y se conecta de forma dinámica con el cliente oficial de League of Legends a través del **League Client Update (LCU)**. Sus funciones clave incluyen:
-
-* **Conexión en Tiempo Real:** Detecta automáticamente cuándo abres League of Legends, identifica el puerto y la clave de seguridad (lockfile) para sincronizarse.
-* **Lectura de Fase de Selección (Draft):** Durante la selección de campeones, lee en tiempo real quiénes están siendo baneados y elegidos.
-* **Auto-Runas y Hechizos:** Configura las runas recomendadas y hechizos de invocador de forma automática al presionar un botón.
-* **Directivas e Importación:** Genera e importa bloques de objetos recomendados (item sets) directamente en tu inventario dentro del juego.
+3. **Nota sobre Windows SmartScreen**:
+   Al tratarse de un ejecutable no firmado digitalmente por un certificado comercial de pago, Windows SmartScreen podría mostrar una advertencia. Haz clic en **Más información** y luego en **Ejecutar de todas formas**.
 
 ---
 
-##  Solución de Problemas (Troubleshooting)
+## Requisitos del Sistema
 
-### 1. El instalador da un error indicando que los archivos están bloqueados
-Si intentas actualizar la aplicación y obtienes un error de instalación porque los archivos `HexDraft.exe` o `node.exe` están en uso:
-* El instalador moderno detendrá automáticamente los procesos anteriores al ejecutarse.
-* Si el problema persiste, ejecuta el script `Detener HexDraft.bat` ubicado en el menú de inicio o dentro del directorio de instalación (`C:\Program Files (x86)\HexDraft\Detener-HexDraft.bat`). Esto forzará el cierre de los procesos en segundo plano.
-
-### 2. HexDraft no detecta mi cliente de League of Legends (LCU Offline)
-* Asegúrate de que el juego esté abierto y hayas iniciado sesión.
-* Asegúrate de que no tienes un firewall bloqueando la comunicación local (puertos del cliente de LoL). HexDraft se comunica únicamente de forma local en tu máquina (`localhost`), no comparte tus credenciales en internet.
-
-### 3. Error al ejecutar scrapings masivos de datos
-* Si al actualizar los metadatos o matchups la sincronización falla con errores de bloqueo del navegador, asegúrate de que no haya instancias de Puppeteer colgadas de ejecuciones anteriores. Reiniciar HexDraft limpiará estas instancias de forma segura.
+- **Sistema Operativo**: Windows 10 / Windows 11 (64-bit).
+- **Dependencias**: Cliente oficial de League of Legends.
+- **Privilegios**: Usuario estándar (o Administrador según la versión del instalador elegida).
 
 ---
+
+## Funcionalidades Principales
+
+- **Conexión Automática con LCU**: Se vincula con el cliente de League de forma local sin requerir credenciales ni configuraciones manuales.
+- **Análisis de Selección de Campeón (Draft)**: Procesa picks, bans y sinergias en tiempo real durante la fase de selección.
+- **Configuración Táctica en Cliente**: Aplicación automática de runas, hechizos e importación de bloques de ítems directo al juego.
+- **Gestión de Actualizaciones**: Alertas integradas para notificar la disponibilidad de nuevas versiones del ejecutable.
+
+---
+
+## Solución de Problemas
+
+### Archivos bloqueados durante la actualización
+Si la actualización indica que los procesos `HexDraft.exe` o `node.exe` están ocupados:
+- Cierra la aplicación desde el icono de la bandeja del sistema o ejecuta la utilidad `Detener-HexDraft.bat` ubicada en el directorio de instalación (`C:\Program Files (x86)\HexDraft\Detener-HexDraft.bat`).
+
+### El cliente de League of Legends no es detectado
+- Comprueba que el cliente de juego esté abierto antes o durante el uso de HexDraft.
+- HexDraft opera estrictamente mediante la API local HTTPS del cliente de juego (`127.0.0.1`).
+
+---
+
+## Licencia y Soporte
+
+HexDraft es un software complementario independiente desarrollado bajo las normativas de uso de API locales del cliente de League of Legends. Todos los derechos reservados.
